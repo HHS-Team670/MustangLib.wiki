@@ -1,1 +1,0 @@
-Welcome to MustangWisdom where FRC team 670 stores their knowledge over the years
