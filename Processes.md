@@ -2,8 +2,17 @@ The following is a list of common processes team 670 does:
 
 ## Processes
 ### Robot related:
- - Zero swerve modules
+ - [[Zero Swerve Modules]]
+ - [[Zero Encoder]]
+ - [[Shooter Calibration]]
+ - [[Robot Specific Constants]]
+
 ### Debugging
- - Debugging stuff
+ - [[Set Up Debugger]]
+ - [[Run Debugger]]
+ 
 ### Field Related
- - 
+ - [[Field Markings]]
+
+### Miscellaneous 
+ - [[]]
