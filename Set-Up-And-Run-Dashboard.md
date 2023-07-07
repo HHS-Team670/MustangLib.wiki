@@ -1,4 +1,6 @@
 # Set Up & Run Dashboard
+#### Authors: Armaan, Aditi
+
 Warning, needs to be updated
 
 - Navigate to Dashboard 20xx folder in 20xx-Robot repository using the terminal

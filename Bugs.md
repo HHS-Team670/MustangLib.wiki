@@ -1,6 +1,8 @@
 # Bugs
+**See [[Bug Template]] for a template on how to add a bug to this page** 
 
 **The following is a list of bugs that affect the entire Robot**
+
 
 ## Robot Bugs
 - [[Frequent Packet Loss Spikes]]
@@ -20,10 +22,10 @@
 #### TankDrive
 - 
 
-#### SwerveDrive
-- [[SwerveDrive Drifting Without Input]]
+#### Swerve Drive
+- [[Swerve Drive Drifting Without Input]]
 
-- [[SwerveDrive Skewing When Rotating And Translating]]
+- [[Swerve Drive Skewing When Rotating And Translating]]
 
 #### H-Drive
 - 
@@ -32,7 +34,9 @@
 - 
 
 ### Arm
-- [[Arm Not Reaching Inputted Setpoint]]
+- [[Arm Not Reaching Setpoint]]
+
+- [[Arm Motion Is Jerky]]
 
 #### SparkMaxRotatingSubsystem 
 - 

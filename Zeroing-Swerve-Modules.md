@@ -1,4 +1,5 @@
 # Zeroing Swerve Modules
+#### Authors: Armaan, Aditi
 
 1. **FACTORY RESET ALL MOTOR CONTROLLERS** (also make sure your drive and steer motors are set correctly)
 
