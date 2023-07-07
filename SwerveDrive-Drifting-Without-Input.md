@@ -5,4 +5,4 @@
 
 - At the end of auton path, robot continues to drift. Park the swerve drive at the end of your path
 
-- See [[Frequent Packet Loss Spikes]]
+- See [[Frequent Packet Loss Spikes]]. This may be the cause of the issue
