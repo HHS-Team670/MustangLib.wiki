@@ -1,5 +1,5 @@
 # Setup and Protocols Guide
-
+#### Authors: Armaan, Aditi
 #### Last Updated: 7/7/23
 
 ---

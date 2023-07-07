@@ -1,5 +1,5 @@
 # File Name/Title
-#### Author: (Your Name)
+#### Authors: (Your Name)
 #### Date: (The date the file was last updated)
 
 ## Status

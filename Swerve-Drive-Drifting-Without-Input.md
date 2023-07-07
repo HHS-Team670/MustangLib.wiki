@@ -1,4 +1,5 @@
 # Swerve Drive Drifting Without Input
+#### Authors: Armaan, Aditi
 #### Date: 7/7/23
 
 ## Status
