@@ -2,7 +2,7 @@ The following is a list of common processes team 670 does:
 
 ## Processes
 ### Robot related:
- - [[Zero-ing Swerve Modules]]
+ - [[Zeroing Swerve Modules]]
  - [[Zero Encoder]]
  - [[Shooter Calibration]]
  - [[Robot Specific Constants]]
