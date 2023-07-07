@@ -1,10 +1,10 @@
-# Shooter Calibration
+# Calibrate Shooter
 
 
 ## RPM only, no hood angle change
 1. For a given distance, find minimum and maximum RPM to score a game piece
 
-2. Move back some set increment (30cm back?)
+2. Move back by a set increment (30cm back?)
 
 3. Find minimum/maximum RPM to score game piece
 
