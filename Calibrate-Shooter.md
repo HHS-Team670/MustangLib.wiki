@@ -1,6 +1,7 @@
 # Calibrate Shooter
-
-
+#### Authors: Armaan, Aditi
+#### Date: 7/7/23
+# Steps
 ## RPM only, no hood angle change
 1. For a given distance, find minimum and maximum RPM to score a game piece
 

@@ -1,5 +1,8 @@
 # Field Markings
+#### Authors: Aditi, Armaan
+#### Date: 7/7/23
 
+# Steps
 ## Setting Up Field Markings
 
 1. Get all necessary points as field-relative X-Y coordinates. Find coordinates by searching “<year> Layout Marking Diagram”, which is a separate PDF from the GameManual.

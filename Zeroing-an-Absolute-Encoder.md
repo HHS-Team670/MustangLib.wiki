@@ -1,5 +1,8 @@
 # Zeroing an Absolute Encoder
 #### Authors: Armaan, Aditi
+#### Date: 7/7/23
+
+# Steps
 
 1. Log the absolute encoder position (through Glass or other Telemetry software)
 

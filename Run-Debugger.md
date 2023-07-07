@@ -1,9 +1,11 @@
 # Run Debugger
 #### Authors: Armaan, Aditi
+#### Date: 7/7/23
 
-- Control/Command - Shift - P in VSCode 
+# Steps
+1. Control/Command - Shift - P in VSCode 
 
-- Select **Debug Robot Code**  
+2. Select **Debug Robot Code**  
 
 
  ## Didn't Work?

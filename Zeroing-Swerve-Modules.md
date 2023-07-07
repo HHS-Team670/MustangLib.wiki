@@ -1,6 +1,8 @@
 # Zeroing Swerve Modules
 #### Authors: Armaan, Aditi
+#### Date: 7/7/23
 
+# Steps
 1. **FACTORY RESET ALL MOTOR CONTROLLERS** (also make sure your drive and steer motors are set correctly)
 
 2. Set all of the *_ANGLE_OFFSET constants to -Math.toRadians(0.0)
