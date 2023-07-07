@@ -1,4 +1,4 @@
-# Zero-ing Swerve Modules
+# Zeroing Swerve Modules
 
 1. **FACTORY RESET ALL MOTOR CONTROLLERS** (also make sure your drive and steer motors are set correctly)
 
