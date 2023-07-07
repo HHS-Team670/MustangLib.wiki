@@ -24,7 +24,7 @@
 ## Solutions
 - (List of solutions to this bug)
 - If solutions have multiple steps format them as h3 (###) Solution X: Title
-  - See: [[Robot-Code-Not-Turning-Green-Despite-No_Runtime-Errors]] 
+  - See: [[Robot-Code-Not-Turning-Green-Despite-No-Runtime-Errors]] 
 
 ### Temporary Solutions
 - (List of stop gap/ temporary solutions that skirt around the bug instead of fixing it)
