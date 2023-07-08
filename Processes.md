@@ -1,6 +1,6 @@
 # Processes
-# Authors: Armaan, Aditi
-# Date: 7/7/23
+#### Authors: Armaan, Aditi
+#### Date: 7/7/23
 **See [[Process Template]] for a template on how to add a bug to this page** 
 The following is a list of common processes team 670 does:
 
