@@ -7,11 +7,11 @@
 
 ## Symptoms
 - The robot does not respond to commands and is overall non-responsive.
-
-- An example is when the driver reports that the drivebase appears to be ingore their input
+- Drivebase appears to be ignore (or delay) driver input
 
 ## Diagnosis
 1. Check the log files for packet loss (it shows up as an orange bar on the graph)
+  - Few 
 
 2. Check the log files for any loop over run errors.
 
@@ -31,7 +31,7 @@
 2. Run pkill -9 FRC_NetCommDaemon
 
 #### Temporary Solution 2: Power Cycle:
-1. Power cycling is the slowest and worst solution, but its really to easy to do and will temporarily fix the issue.
+1. Power cycling is the slowest and worst solution, but is easy to do and will temporarily fix the issue.
 
 #### Temporary Solution 3: No Wifi Around Robot
 1. Minimize the wifi connections near the robot, this may alleviate some of the symptoms
