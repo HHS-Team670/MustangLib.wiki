@@ -11,6 +11,7 @@
 - [[Cannot Build]]
 - [[Cannot Debug]]
 - [[Robot Does Not Follow Expected Path At Comps]]
+- [[Robot Movement is Jerky]]
 
 
 **The following is a list of bugs that are organized by subsystem**
@@ -26,6 +27,8 @@
 - [[Swerve Drive Drifting Without Input]]
 
 - [[Swerve Drive Skewing When Rotating And Translating]]
+
+- [[Robot Movement is Jerky]]
 
 #### H-Drive
 - 
