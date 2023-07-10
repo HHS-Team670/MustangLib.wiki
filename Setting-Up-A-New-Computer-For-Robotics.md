@@ -6,7 +6,7 @@
 
 Feel free to contact us if you have questions: [dev@homesteadrobotics.com](mailto:dev@homesteadrobotics.com)
 
-**Prerequisites**
+## Prerequisites
 
 ---
 
@@ -17,7 +17,7 @@ Feel free to contact us if you have questions: [dev@homesteadrobotics.com](mailt
     - You will need Java 17
     - See [[Switch-Java-Version]] for how to install java 17
 
-**GitHub Setup**
+## GitHub Setup
 
 ---
 
@@ -29,7 +29,7 @@ Access to repositories on the team page will be provided as needed.
 
 Next, for an easy-to-use GUI, install GitHub Desktop here: [https://desktop.github.com/](https://desktop.github.com/)
 
-**FRC Java Tools Setup**
+## FRC Java Tools Setup
 
 ---
 
@@ -44,7 +44,7 @@ Next, for an easy-to-use GUI, install GitHub Desktop here: [https://desktop.gith
         2. Install the WPiLib extension
 4. Direct link to the official WPILib and tools release, for reference: [https://github.com/wpilibsuite/allwpilib/releases/](https://github.com/wpilibsuite/allwpilib/releases/tag/v2020.1.1). Check for updates if necessary, in the case of changes we'll let you know.
 
-**Additional VSCode Plugins**
+## Additional VSCode Plugins
 
 
 ---
@@ -69,7 +69,7 @@ These help with reading and making sense of data files:
 - Rainbow CSV
 - PrettifyJSON
 
-**Communication**
+## Communication 
 
 ---
 
