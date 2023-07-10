@@ -5,7 +5,13 @@
 # Steps
 1.  Plug REV Hardware Client into the PDH (which looks like this https://www.revrobotics.com/rev-11-1850/)
 2.  If you're working with a PDP (www.vexrobotics.com/217-4244.html), plug it into the roboRIO 
-3.  
+3.  [find a break in the thing]
+4.  If you notice a break, check on that Spark Max's CAN wiring
+5.  (Mechanical) Issues that may cause a break:
+> * Wire snaps (check this visually, summon electrical team to fix)
+> * CAN isn't plugged into the Spark Max all the way (check this by pulling at the wire; fix it by stuffing it back into the "v-" port with your fingernails and make sure it goes in all the way. You can test it by gently tugging at it.)
+> * Solder crimp fails (check this by tugging at the little tubes connecting the wires together:  <img width="398" alt="Screen Shot 2023-07-10 at 1 09 24 PM" src="https://github.com/HHS-Team670/MustangLib/assets/91094168/5c65cf9a-3b3e-4c31-9df5-f681488a6af3"> You can use a lot of force here because if you can manually rip it apart it needs to be redone. Again summon electrical team.)
+
 
 ## Resources
 * https://docs.revrobotics.com/sparkmax/status-led
