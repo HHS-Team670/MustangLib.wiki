@@ -23,4 +23,4 @@
 3. Guess and check until robot stops jittering too much
 
 ## Resources
-- [[Install-RevHardwareCliend]]
+- [[Install-RevHardwareClient]]
