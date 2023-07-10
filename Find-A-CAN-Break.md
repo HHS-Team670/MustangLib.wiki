@@ -12,7 +12,7 @@
     * Check this visually, summon electrical team to fix it
 * CAN isn't plugged into the Spark Max all the way
     * Check this by pulling at the wire; fix it by stuffing the white plug back into the "v-" port with your fingernails and make sure it goes in all the way. You can test it by gently tugging at it.
-    * <img width="350" alt="Screen Shot 2023-07-10 at 1 18 56 PM" src="https://github.com/HHS-Team670/MustangLib/assets/91094168/a1c9dbf0-e978-4871-b89b-2644d4c31a88">
+    * <img width="350" alt="yeehaw" src="https://github.com/HHS-Team670/MustangLib/assets/91094168/c4cee22d-2937-4684-8203-be7d18c282ba">
 * Solder crimp fails
     * Check this by tugging at the wires on each end of these little tubes:  <img width="350" alt="Screen Shot 2023-07-10 at 1 09 24 PM" src="https://github.com/HHS-Team670/MustangLib/assets/91094168/5c65cf9a-3b3e-4c31-9df5-f681488a6af3"> 
     * You can use a lot of force here because if you can manually rip it apart it needs to be redone. Again summon electrical team to fix it.
