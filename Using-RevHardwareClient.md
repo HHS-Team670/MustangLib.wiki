@@ -1,4 +1,4 @@
-# Using-RevHardwareClient
+# Using RevHardwareClient
 #### Authors: Armaan, Aditi
 #### Date: 7/10/23
 
