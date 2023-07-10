@@ -1,4 +1,4 @@
-# Get Or Flash CAN ID's
+# Get Or Flash CAN ID's (WINDOWS ONLY)
 #### Authors: Eric Larkins
 #### Date: 7/10/23
 
