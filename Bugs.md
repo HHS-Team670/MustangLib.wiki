@@ -9,7 +9,7 @@
 - [[Robot Code Not Turning Green Despite No Runtime Errors]]
 - [[Cannot Deploy]]
 - [[Cannot Build]]
-- [[Cannot Debug]]
+- [[Cannot Run Debugger]]
 - [[Robot Does Not Follow Expected Path At Comps]]
 - [[Robot Movement is Jerky]]
 
