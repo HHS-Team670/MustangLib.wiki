@@ -3,9 +3,12 @@
 #### Date: (The date the file was last updated)
 
 # Steps
-1.  (A numbered list of steps to complete the process)
-2.  Use Windows/Mac if there are OS specific steps ex: [[Switch Java Version]]
-## Windows
-## Mac
+1.  Open RevHardwareClient 
+2.  Fancy electrical stuff
+3. [[File Name]]
+4. [hyperlink] 
+
 
 ## Resources
+-
+- 
