@@ -3,7 +3,7 @@
 #### Date: 7/7/23
 
 # Steps
-1. Install Java 17 using this link: [https://www.oracle.com/java/technologies/downloads/#java17]
+1. Install Java 17 using this link: [Install Java 17] (https://www.oracle.com/java/technologies/downloads/#java17)
 
 ## Mac:
 2. https://medium.com/@devkosal/switching-java-jdk-versions-on-macos-80bc868e686a 
