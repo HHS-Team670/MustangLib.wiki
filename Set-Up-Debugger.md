@@ -15,4 +15,3 @@
 3. `/home/lvuser run vi remotdebugcommand`
 4. `In address, need =*: <port number>` 
    1. Ask a tech lead if you reach this step
-  

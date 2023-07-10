@@ -8,7 +8,10 @@
 - Don't crowd the pits unless thats your job
 - Excersise common sense
   - Depend on the common sense of officers.
-- Take a walk
+- Explore
+    - get some pins
+- Consume food and water
+- Sleep especially if you work in the pit or drive
 
 
 # Checklist
