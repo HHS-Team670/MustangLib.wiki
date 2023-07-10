@@ -9,7 +9,7 @@
 
 2. Make sure the robot is on
 
-3.  Plug a USB cable into the spark max you wish to connect to. (or plug into the<karen's respone>)
+3.  Plug a USB cable into the spark max you wish to connect to. (or plug into the roborio)
 
 4.  In the bottom left corner of the screen press the rescan button and unplug and plug back in the usb to your computer until can devices show up.
     - If they do not show up, call electrical
