@@ -25,4 +25,4 @@
 - Looking forward a control loop
   
 ## Resources
-- https://www.chiefdelphi.com/t/whitepaper-swerve-drive-skew-and-second-order-kinematics/416964]
+- https://www.chiefdelphi.com/t/whitepaper-swerve-drive-skew-and-second-order-kinematics/416964
