@@ -7,7 +7,7 @@
 2.  If you're working with a PDP (www.vexrobotics.com/217-4244.html), plug it into the roboRIO 
 3.  [find a break in the thing]
 4.  If you notice a break, check on that Spark Max's CAN wiring
-5.  (Mechanical) Issues that may cause a break:
+5.  (Wiring) Issues that may cause a break:
 * **Wire snaps**
     * Check this visually, summon electrical team to fix it
 * **CAN isn't plugged into the Spark Max all the way**
