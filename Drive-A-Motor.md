@@ -10,7 +10,7 @@
 4.  Once the spark max is registered on REV hardware client, click on it
 5.  Click on the Run tab 
 6. Make sure the mode selected is in percent
-6.  Choose the power percentage to run on with the slider or the text box above the slider
+6.  Choose the power percentage to run on with the slider or the text box above the slider (-1 to 0 is backwards, 0 to 1 is forward)
 7.  Click on the run motor button, to stop the motor click the same button again.
 
 
