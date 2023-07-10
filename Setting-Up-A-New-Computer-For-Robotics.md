@@ -49,7 +49,7 @@ Next, for an easy-to-use GUI, install GitHub Desktop here: [https://desktop.gith
 
 ---
 
-We highly recommend that you install the **Team 670 Extensions Pack** in the “Extensions” section of the VSCode menu. It includes the following extensions that will make your life much easier.
+We highly recommend that you install the **Team 670 Extensions Pack**,  **Live Share**, and **Tabnine** in the “Extensions” section of the VSCode menu. It includes the following extensions that will make your life much easier.
 
 General:
 

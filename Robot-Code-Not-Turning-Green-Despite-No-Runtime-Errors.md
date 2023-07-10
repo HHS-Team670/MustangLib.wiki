@@ -52,5 +52,4 @@
 6. If not, repeat steps 4 and 5 untill it works (if it takes more than 3 or 4 tries ask a lead)
 
 ## Resources
-- (List of resources that may aid in the solving of this bug)
-- This can include links to robot code, chief delphi threads, and just additional text about the problem
+- [[Frequent Packet Loss Spikes]]

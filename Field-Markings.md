@@ -19,4 +19,4 @@ Even if you measure all 4 perfectly, though, this method is **still prone to par
 
 - For instance, in this example, do NOT measure them 50cm at a time. Instead, lay down the measuring tape and measure 50, 100, and 150cm from the wall. This will greatly increase precision.
 
-<Insert image here>
+![Alt text](fieldmarkings.png)

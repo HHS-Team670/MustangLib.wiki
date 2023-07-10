@@ -7,7 +7,7 @@
 
 ## Symptoms
 -  Deploying robot code returns **Build Failed** or never even attempts building
--  When building the console prints out "Are you connected to the robot"?\
+-  When building the console prints out "Are you connected to the robot"?
 
 ## Solutions
 - If the process does not get past the build stage (check if build fails), then see [[Cannot Build]] 

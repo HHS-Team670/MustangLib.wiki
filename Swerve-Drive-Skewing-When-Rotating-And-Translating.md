@@ -12,14 +12,6 @@
   
 **Note: If you see this error after 2023 Summer, we have failed, we are sorry. Anyway, have fun debugging!**
 
-## Diagnosis
-- (List of steps to diagnose this bug)
-- How to diagnose that this bug is the issue
-- If there are case specific solution mark them as seen in [[Swerve-Drive-Drifting-Without-Input]]
-- If this bug is self explanatory do not include this section
-
-
-
 ## Solutions
 ### Solution 1 (In Progress): Implement Second Order Kinematics
 - Implement the fixes from the chief delphi thread above
@@ -33,4 +25,4 @@
 - Looking forward a control loop
   
 ## Resources
-- https://www.chiefdelphi.com/t/whitepaper-swerve-drive-skew-and-second-order-kinematics/416964 
+- [https://www.chiefdelphi.com/t/whitepaper-swerve-drive-skew-and-second-order-kinematics/416964] 
