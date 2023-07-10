@@ -8,9 +8,10 @@
 3.  Make sure the spark max is connected to power (the side with only the red and black wire should be connected to a power distribution panel 
     which looks like this www.vexrobotics.com/217-4244.html)
 4.  Once the spark max is registered on REV hardware client, click on it
-5.  Click on the (fill name later) tab 
-6.  Click on (fill name later) box then choose the power percentage to run on with the slider or the text box next to the slider
-7.  Click on run motor, to stop the motor, click stop motor.
+5.  Click on the Run tab 
+6. Make sure the mode selected is in percent
+6.  Choose the power percentage to run on with the slider or the text box above the slider
+7.  Click on the run motor button, to stop the motor click the same button again.
 
 
 ## Resources
