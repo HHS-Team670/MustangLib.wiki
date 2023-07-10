@@ -1,11 +1,10 @@
-# File Name/Title
-#### Authors: (Your Name)
-#### Date: (The date the file was last updated)
+# Find a CAN Break
+#### Authors: Karen
+#### Date: 7/10/2023
 
 # Steps
-1.  (A numbered list of steps to complete the process)
-2.  Use Windows/Mac if there are OS specific steps ex: [[Switch Java Version]]
-## Windows
-## Mac
+1.  Look at the Spark Maxes' status led colors
+2.  
 
 ## Resources
+* https://docs.revrobotics.com/sparkmax/status-led
