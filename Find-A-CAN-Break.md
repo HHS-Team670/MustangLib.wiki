@@ -11,7 +11,8 @@
 * Wire snaps 
     * Check this visually, summon electrical team to fix it
 * CAN isn't plugged into the Spark Max all the way
-    * Check this by pulling at the wire; fix it by stuffing the white plug back into the "v-" port with your fingernails and make sure it goes in all the way. If it doesn't work or plug in, flip the white plug piece upside down and it will. When it's plugged in all the way, it should sit almost flush with the opening (the image below is not in all the way). You can test it by jiggling it (it shouldn't come out).
+    * Check this visually: When it's plugged in all the way, it should sit almost flush with the opening (the image below is not in all the way)
+    * Fix it by stuffing the white plug back into the "v-" port with your fingernails and make sure it goes in all the way. If it doesn't plug in, flip the white plug piece upside down and it will. You can test it by jiggling it (it shouldn't come out).
     * <img width="350" alt="yeehaw" src="https://github.com/HHS-Team670/MustangLib/assets/91094168/c4cee22d-2937-4684-8203-be7d18c282ba">
 * Solder crimp fails
     * Check this by tugging at the wires on each end of these little tubes:  <img width="350" alt="Screen Shot 2023-07-10 at 1 09 24 PM" src="https://github.com/HHS-Team670/MustangLib/assets/91094168/5c65cf9a-3b3e-4c31-9df5-f681488a6af3"> 
