@@ -8,7 +8,7 @@
 3.  [find a break in the thing]
 4.  If you notice a break, check on that Spark Max's CAN wiring
 5.  (Mechanical) Issues that may cause a break:
-* **Wire snaps **
+* **Wire snaps**
     * Check this visually, summon electrical team to fix it
 * **CAN isn't plugged into the Spark Max all the way**
     * Check this visually: When it's plugged in all the way, it should sit flush with the opening (the first image below is not in all the way, but the second one is)
