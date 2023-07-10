@@ -12,6 +12,7 @@
     - get some pins
 - Consume food and water
 - Sleep especially if you work in the pit or drive
+- Do not drill holes into the roboRIO
 
 
 # Checklist
