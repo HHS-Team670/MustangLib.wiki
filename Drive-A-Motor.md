@@ -10,7 +10,6 @@
 5.  Click on the (fill name later) tab 
 6.  Click on (fill name later) box then choose the power percentage to run on with the slider or the text box next to the slider
 7.  Click on run motor, to stop the motor, click stop motor.
-## Windows
 
 
 ## Resources
