@@ -25,3 +25,4 @@ The following is a list of common processes team 670 does:
  - [[Set Up And Run Dashboard]]
  - [[Install Driverstation]]
  - [[Install RevHardwareClient]]
+ - [[Using-RevHardwareClient]]
