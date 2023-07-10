@@ -3,7 +3,7 @@
 #### Date: 7/10/23
 
 # Steps
-1.  Download the REV Hardware client if not already downloaded (only downloads on Windows)
+1.  Download the REV Hardware Client if not already downloaded (only downloads on Windows)
 2.  Plug your computer into the spark max with a USB-C cable (should be the only port open, labeled "v+")
 3.  Make sure the spark max is connected to power (the side with only the red and black wire should be connected to a power distribution panel 
     which looks like this www.vexrobotics.com/217-4244.html)
@@ -15,4 +15,4 @@
 
 
 ## Resources
-* https://docs.revrobotics.com/rev-hardware-client/getting-started/installation-instructions
+* Download REV Hardware Client: https://docs.revrobotics.com/rev-hardware-client/getting-started/installation-instructions
