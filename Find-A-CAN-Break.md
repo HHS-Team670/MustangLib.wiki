@@ -21,4 +21,4 @@
 
 
 ## Resources
-* https://docs.revrobotics.com/sparkmax/status-led
+* Spark Max Status Lights: https://docs.revrobotics.com/sparkmax/status-led
