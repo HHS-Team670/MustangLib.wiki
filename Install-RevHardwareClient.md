@@ -1,4 +1,4 @@
-# Instal RevHardwareClient
+# Install RevHardwareClient
 #### Authors: Armaan
 #### Date: 7/10/23
 
