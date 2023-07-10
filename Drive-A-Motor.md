@@ -16,4 +16,4 @@
 
 ## Resources
 * Download REV Hardware Client: https://docs.revrobotics.com/rev-hardware-client/getting-started/installation-instructions
-* **Read this** for thorough instructions with the UI: https://docs.revrobotics.com/sparkmax/gs-sm/connect-a-spark-max-over-usb
+* **Read this** for thorough instructions: https://docs.revrobotics.com/sparkmax/gs-sm/connect-a-spark-max-over-usb
