@@ -3,7 +3,7 @@
 #### Date: 7/10/23
 
 # Steps
-1.  Download the REV Hardware client if not already downloaded
+1.  Download the REV Hardware Client if not already downloaded
 2.  Plug your computer into the Spark Max with a USB-C cable (should be the only port open, labeled "v+")
 3.  Wait for the spark max to register in your REV client (robot does not need to be powered on because your computer powers the Spark Max)
 4.  At the top of the screen, find a box labeled "CAN ID" with the CAN ID
