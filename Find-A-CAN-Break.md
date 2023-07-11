@@ -1,13 +1,11 @@
 # Find a CAN Break
-#### Authors: Karen
+#### Authors: Karen, Eric Larkins
 #### Date: 7/10/2023
 
 # Steps
-1.  Plug REV Hardware Client into the PDH (which looks like this https://www.revrobotics.com/rev-11-1850/)
-2.  If you're working with a PDP (www.vexrobotics.com/217-4244.html), plug it into the roboRIO 
-3.  [find a break in the thing]
-4.  If you notice a break, check on that Spark Max's CAN wiring
-5.  Check these (wiring/ hardware) issues that may cause a break:
+1.  Plug REV Hardware Client into any Spark Max or the PDH (which looks like this https://www.revrobotics.com/rev-11-1850/)
+2.  Find where the Spark Maxes stop registering in REV Hardware Client
+3.  Check these (wiring/ hardware) issues that may cause a break around the first Spark Max that doesn't register:
 * **Wire snaps**
     * Check this visually, summon electrical team to fix it
 * **CAN isn't plugged into the Spark Max all the way**
