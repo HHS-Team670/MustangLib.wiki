@@ -17,12 +17,12 @@
 5. Follow the link to your specific use case
    1. [[Get Or Flash CAN ID]]
    2. [[Drive A Motor]]
-   3. [[Find A CAN break]]
+   3. [[CAN Break]]
    4. [[Measure Arbitrary Feed Forward]]
 
 ## Resources
 - Electrical Team: The electrical team is composed of mythical beings that can magically determine electrical issues on the robot. With their knowledge you can solve nigh impossible electrical problems
 - [[Get Or Flash CAN ID]]
 - [[Drive A Motor]]
-- [[Find A CAN break]]
+- [[CAN Break]]
 - [[Measure Arbitrary Feed Forward]]
