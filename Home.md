@@ -9,4 +9,4 @@ These include setting up new robots, reading MAC addresses, setting up the debug
 
 Here are some common [[Bugs]] and their fixes.
 
-Interestly enough despite sitting behind a computer all day long, tech is in fact a very dangerous job. As such, here is come [[Common Sense]] guidelines to help you survive with the robot.
+Interestingly enough despite sitting behind a computer all day long, tech is in fact a very dangerous job. As such, here are some [[Common Sense]] guidelines to help you survive with the robot.
