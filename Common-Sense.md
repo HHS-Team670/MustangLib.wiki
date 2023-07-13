@@ -17,7 +17,7 @@
 
 ### How to be a good programmer
 - Commit and push you code before you leave or whenever you make important changes
-  - If you dod not push code before leaving, no one else will be able to access it and they will have to redo all of your work
+  - If you do not push code before leaving, no one else will be able to access it and they will have to redo all of your work
   - Its also really annoying
   - Pushing also makes debugging easier 
 
