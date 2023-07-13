@@ -26,3 +26,4 @@ The following is a list of common processes team 670 does:
  - [[Install Driverstation]]
  - [[Install RevHardwareClient]]
  - [[Using-RevHardwareClient]]
+ - [[Changing Git Submodule Name (Renaming MustangLib)]]
