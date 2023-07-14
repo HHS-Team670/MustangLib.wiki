@@ -11,7 +11,7 @@ Testing autonomous routines can be incredibly [tedious, time consuming, and frus
 
 - **Always hover over `Enter`**. No explanation needed.
 
-- **Have a designated video-taker.** It's super helpful to observe what went wrong. Was the trajectory wrong? Did it overshoot in the middle or just at the end? Was the intake spinning? etc. Also, when you review the videos, you'll feel like [Tadashi from Big Hero Six](https://youtu.be/xAWesAmOjrw?t=77) :)
+- **Designate a video-taker.** It's super helpful to observe what went wrong. Was the trajectory wrong? Did it overshoot in the middle or just at the end? Was the intake spinning? etc. Also, when you review the videos, you'll feel like [Tadashi from Big Hero Six](https://youtu.be/xAWesAmOjrw?t=77) :)
 
 - **Don't make the robot turn too quickly.** The slow turn on the left is preferred over the fast turn on the right. When the robot turns too quickly, it varies more from one trial to the next.
 
