@@ -1,6 +1,6 @@
 # Autonomous
 #### Authors: Justin Hwang
-#### Date: 7/13/2023
+#### Date: 7/14/2023
 
 # Autonomous planning and setup
 1.  First, ensure that your [[Field Markings]] are as accurate as possible
@@ -9,7 +9,7 @@
 4.  Create a class that extends `SequentialCommandGroup` and implements `MustangCommand` (See `CenterEngage.java` in `2023-Robot` for reference)
 
 # Autonomous testing
-Testing autonomous routines can be incredibly [tedious, time consuming, and frustrating](https://www.youtube.com/watch?v=RTX3hRpmB8g). While testing, use the following information to reduce variance from one trial to the next. This will help to converge on an effective, consistent autonomous routine as quickly as possible.
+Testing autonomous routines can be incredibly [tedious, time consuming, and frustrating](https://www.youtube.com/watch?v=RTX3hRpmB8g). While testing, use the following guidelines to reduce variance from one trial to the next. This will help to converge on an effective, consistent autonomous routine as quickly as possible.
 
 - **Always hover over `Enter`**. No explanation needed.
 
