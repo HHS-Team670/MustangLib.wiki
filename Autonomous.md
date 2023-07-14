@@ -1,6 +1,4 @@
-# Autonomous
 #### Authors: Justin Hwang
-#### Date: 7/14/2023
 
 # Autonomous planning and setup
 1.  First, ensure that your [[Field Markings]] are as accurate as possible
