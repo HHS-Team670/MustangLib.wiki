@@ -1,12 +1,12 @@
 #### Authors: Justin Hwang
 
-# Autonomous planning and setup
+# Planning and setup
 1.  First, ensure that your [[Field Markings]] are as accurate as possible
 2.  Plan your autonomous routines efficiently. **Realistically, you can only refine two or three**.
 3.  Add the routines to PathPlanner, including waypoints.
 4.  Create a class that extends `SequentialCommandGroup` and implements `MustangCommand` (See `CenterEngage.java` in `2023-Robot` for reference)
 
-# Autonomous testing
+# Testing guidelines
 Testing autonomous routines can be incredibly [tedious, time consuming, and frustrating](https://www.youtube.com/watch?v=RTX3hRpmB8g). While testing, use the following guidelines to reduce variance from one trial to the next. This will help to converge on an effective, consistent autonomous routine as quickly as possible.
 
 - **Always hover over `Enter`**. No explanation needed.
