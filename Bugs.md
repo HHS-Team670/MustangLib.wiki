@@ -45,13 +45,14 @@
 - 
 
 ### OI
-- 
+- [Controls are unresponsive](https://github.com/HHS-Team670/MustangLib/wiki/Frequent-Packet-Loss-Spikes)
 
 ### Vision
 - 
 
 ### Auton
-- 
+- General [[Autonomous]] guidelines
+- [[Robot Movement is Jerky]]
 
 ### Intake
 - 

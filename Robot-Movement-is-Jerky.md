@@ -1,6 +1,6 @@
 # Robot Movement is Jerky
 #### Authors: Justin Hwang
-#### Date: 7/8/23
+#### Date: 7/14/23
 
 ## Status
 - N/A
@@ -10,6 +10,8 @@
 - LEDs flicker on and off
 - If battery indicator in DriverStation flashes red and dips to low voltage (less than 8.0), you are overdrawing your battery. See Solutions 1-3.
 - If the battery indicator in DriverStation is NOT dipping, you may have packet loss. See [[Frequent Packet Loss Spikes]]
+
+> Battery overdraw can be obvious, like the end of [Trial 51](https://youtu.be/RTX3hRpmB8g?t=787), or more subtle like [Trial 41](https://youtu.be/RTX3hRpmB8g?t=634). The sound is the clearest indicator.
 
 ## Solutions
 
@@ -27,7 +29,7 @@
 
 ## Resources
 ### 2023 CVR
-We replaced our main breaker right before practice day and were unable to move without a lot of jittering. In the pit, we found that the main breaker was not connected properly. Fixing that connection resolved the jerkiness issues we were seeing.
+We replaced our main breaker right before practice day and were unable to move without jittering. In the pit, we found that the main breaker was not connected properly. Fixing that connection resolved the jerkiness issues we were seeing.
 
 ### 2023 MBR
 In 2023, we replaced our Mk4i L1 modules for L2 modules between CVR and MBR. On the MBR practice day, we couldn't get through a full match without the robot jittering. At the end of practice day, we realized we had our DriveBase motors limited to 80 amps, which is very high. After limiting the current to 50 amps per motor, we ran smoothly during quals.

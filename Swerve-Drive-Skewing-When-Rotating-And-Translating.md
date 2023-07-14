@@ -8,7 +8,7 @@
 ## Symptoms
 - The robot goes off course when rotating and translating. Especially noticable during auton
 - Auton kids dying
-  -  ![Justin Dying](Autonpain.png)
+  -  ![Justin Dying](images/auton/Autonpain.png)
   
 **Note: If you see this error after 2023 Summer, we have failed, we are sorry. Anyway, have fun debugging!**
 

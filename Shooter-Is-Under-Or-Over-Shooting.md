@@ -7,7 +7,7 @@
 
 
 ## Symptoms
-- Shooter consistently and unexpectadly under or overshooters the target
+- Shooter consistently and unexpectedly under or overshoots the target
 
 ## Diagnosis
 - If shooter was never consistently accurate see solution 1

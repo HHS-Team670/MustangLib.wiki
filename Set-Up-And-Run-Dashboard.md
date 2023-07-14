@@ -1,30 +1,35 @@
 # Set Up & Run Dashboard
-#### Authors: Armaan, Aditi
-#### Date: 7/7/23
+#### Authors: Armaan, Aditi, Justin H
+#### Date: 7/14/23
 
 
-- Navigate to Dashboard 20xx folder in 20xx-Robot repository using the terminal
+
 
  ## Running locally for testing
 
-1. Run command python3 -m pynetworktables2js --robot=127.0.0.1 to start the client that will write data to NetworkTables
+1. Navigate to `Dashboard-20xx` folder in `20xx-Robot` repository using the terminal
 
-2. Go to localhost:8888 in a new browser window
+2. Run command `python3 -m pynetworktables2js --robot=127.0.0.1` to start the client that will write data to NetworkTables
 
-3. Open up Glass, start a server with the following settings
+3. Go to `localhost:8888` in a new browser window
 
-![Dashboard Server Settings](dashboardserversettings.png)
+4. Open up Glass, start a server with the following settings
 
-- See the values updating in Glass to ensure Dashboard is behaving as intended
+![Dashboard Server Settings](images/dashboardserversettings.png)
 
-![Example Values](ExampleDashboardValues.png)
+5. Ensure the values are updating in Glass.
+
+![Example Values](images/ExampleDashboardValues.png)
 
 ## Running dashboard with the robot
 
-1. Connect to robot wifi
 
-2. Run the same command in step 1 (on Running locally for testing) with the IP address changed to 10.6.70.2
+1. Navigate to `Dashboard-20xx` folder in `20xx-Robot` repository using the terminal
 
-3. Go to localhost:8888 in a new browser window
+2. Connect to Robot WiFi
 
-4. Open up SmartDashboard to ensure values are updating correctly (either use the shortcut on the team Driver laptop or run npm start in the dashboard folder)
+3. Run the same command in Step 2 (on "Running locally for testing") with the IP address changed to `10.6.70.2`
+
+4. Go to `localhost:8888` in a new browser window
+
+5. Open up SmartDashboard to ensure values are updating correctly (either use the shortcut on the team Driver laptop or run `npm start` in the dashboard directory)

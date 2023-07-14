@@ -9,7 +9,7 @@
 - When moving the arm's motion can be described as jerky
   - Aditi: "Its wiggling around"
 - **Not this**
-  - ![Alt text](jerky.png)
+  - ![Alt text](images/jerky.png)
 
 ## Solutions
 - Implement Arbitrary FF
@@ -17,4 +17,4 @@
 
 ## Resources
 - [[Arm Not Reaching Setpoint]]
-- ![Alt text](jerky.png)
+- ![Alt text](images/jerky.png)
