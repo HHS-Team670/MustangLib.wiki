@@ -4,18 +4,18 @@
 
 # Autonomous planning and setup
 1.  First, ensure that your [[Field Markings]] are as accurate as possible
-2.  Plan your autonomous routines efficiently. Realistically, you can only refine two or three.
+2.  Plan your autonomous routines efficiently. **Realistically, you can only refine two or three**.
 3.  Add the routines to PathPlanner, including waypoints.
 4.  Create a class that extends `SequentialCommandGroup` and implements `MustangCommand` (See `CenterEngage.java` in `2023-Robot` for reference)
 
 # Autonomous testing
-Testing autonomous routines can be incredibly tedious, time consuming, and frustrating. See [3 Piece Auto](https://www.youtube.com/watch?v=RTX3hRpmB8g) as an example. But, there are some things you can do to minimize variance from one trial to the next.
+Testing autonomous routines can be incredibly [tedious, time consuming, and frustrating](https://www.youtube.com/watch?v=RTX3hRpmB8g). While testing, use the following information to reduce variance from one trial to the next. This will help to converge on an effective, consistent autonomous routine as quickly as possible.
 
-- Don't make the robot turn too quickly. The slow turn on the left is preferred over the fast turn on the right.
+- Don't make the robot turn too quickly. The slow turn on the left is preferred over the fast turn on the right. When the robot turns too quickly, it varies more from one trial to the next.
 
 ![Slow turn](auton_images/slow180.gif) ![Fast turn](auton_images/fast180.gif)
 
-- Adjust the curve using the handles, NOT by adding another waypoint. Only add waypoints when absolutely necessary! For example, both of these create an S-curve, but the left one is better. When you use fewer control points, the robot will generally move more smoothly.
+- Adjust the curve using the handles, NOT by adding another waypoint. Only add waypoints when absolutely necessary! For example, both of these create an S-curve, but the first one is better. When you use fewer control points, the robot will generally move more smoothly.
 
 ![Few control points](auton_images/few_control_points.png) ![Many control points](auton_images/many_control_points.png)
 
@@ -25,9 +25,10 @@ Testing autonomous routines can be incredibly tedious, time consuming, and frust
 
 - **Align the robot methodically at the start of every trial**. When possible, align the robot against a wall or barrier. Physically align all swerve modules before each trial. Make sure that your re-zeroing process is repeatable and consistent.
 <details>
-    <summary>2023 Arm</summary>
-    In 2023, the arm was particularly finnicky, since the 3 joints all had some mechanical backlash, especially the wrist. The wrist could wiggle by ~20 degrees without the encoder detecting any change. Therefore, when zeroing the arm, we needed to ensure that the claw was on the correct "side" of the dead zone. Otherwise, the wrist would be zeroed inconsistently.
-    To zero the arm, we placed it in the `STOWED` state (claw facing outwards), let gravity pull the joints downward, then restarted code. Once all joints gave a `HealthState` of `GREEN`, we could pre-load the cone and rotate the Wrist to the `STARTING` state inside the frame perimeter. Witthout these extra steps, the robot often missed placing the pre-loaded cone.
+    <summary>More info</summary>
+    In 2023, the Arm was particularly finnicky since the 3 joints all had some mechanical backlash. The wrist could wiggle by ~20 degrees without the encoder detecting any change. So, when zeroing the arm, we needed to ensure that the claw was on the correct "side" of the dead zone, or else the wrist would be zeroed inconsistently.
+    To zero the arm, we placed it in the `STOWED` state (claw facing outwards), let gravity pull the joints downward, then restarted code. Once all joints gave a `HealthState` of `GREEN`, we could pre-load the cone and rotate the Wrist to the `STARTING` state inside the frame perimeter.
+    These extra steps increased consistency between trials and at competitions.
 </details>
 
 
