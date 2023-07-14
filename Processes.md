@@ -6,20 +6,24 @@ The following is a list of common processes team 670 does:
 
 
 ### Robot related:
- - [[Setup New Robot Repo]]
- - [[Zeroing Swerve Modules]]
- - [[Zeroing an Absolute Encoder]]
  - [[Calibrate Shooter]]
- - [[Use Robot Specific Constants]]
  - [[Calibrate Vision]]
  - [[Measure Arbitrary Feed Forward]]
+ - [[Setup New Robot Repo]]
+ - [[Use Robot Specific Constants]]
+ - [[Zeroing Swerve Modules]]
+ - [[Zeroing an Absolute Encoder]]
+
 
 ### Debugging
- - [[Set Up Debugger]]
  - [[Run Debugger]]
+ - [[Set Up Debugger]]
  
 ### Field Related
  - [[Field Markings]]
+
+### Autonomous
+- [[Autonomous]]
 
 ### Miscellaneous 
  - [[Set Up And Run Dashboard]]

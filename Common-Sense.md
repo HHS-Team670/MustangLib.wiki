@@ -17,21 +17,21 @@
 
 ### How to be a good programmer
 - Commit and push you code before you leave or whenever you make important changes
-  - If you dod not push code before leaving, no one else will be able to access it and they will have to redo all of your work
+  - If you do not push code before leaving, no one else will be able to access it, and they may have to redo all of your work
   - Its also really annoying
   - Pushing also makes debugging easier 
 
 - Do not implement any infinite loops
   - This is annoying to debug and will render the robot non-functional
-  - ~~while(true){}~~
+  - ~~`while(true){}`~~
   
-- Do not reference robot specific or game specific constants in mustangLib 
+- Do not reference robot specific or game specific constants in MustangLib 
     - It traumatizes the future tech leads 
 
 - If you yourself begin referring to your code as sketchy, scuffed or anything else similar, there are probably better ways to solve the problem
   - Disregard this rule at competitions
   
-- Do not get distracted by the many vs code extensions that you have 
+- Do not get distracted by the many VSCode extensions that you have 
 
 ### How to test code efficiently
 - Deploy code after saving all of your changes and make sure that you are connected to the correct robot
@@ -39,35 +39,29 @@
 - Clear the area around the robot
 
 - Make sure the battery is still good and strapped down
-  - if the robot begins seizing after some testing and you notice the battery voltage dropping below 8, replace the battery
+  - See [[Robot Movement Is Jerky]]
 
 - Gather as much data as possible during testing to accelerate debugging
-    - use breakpoints or track values through glass
+    - Use breakpoints
+    - Track values through glass
+    - Take a video to review what went wrong
 
 ### How to not become a casualty or cause additonal casualties
 - Do not remain within reach of the robot while it is enabled especially if the code is untested
   -  A notable example of this is the arm on the 2023 robot.
-  -  During the initial stages, the arm often spun rapidly and smashed itself into the ground
-  -  Exercising common sense, no tech kid remained either directly in front of or directly behind the robot while it was being tested
-  -  This prevent numerous casualties
+      - During the initial stages, the arm often spun rapidly and smashed itself into the ground
   
 - If something is excessively hot or you can smell electrical smoke, either call an electrical or mech member and explain the problem
   - If it is on fire get help fast 
 
-- In case of injury judge the severity and receive first aid as necessary
-  - If you have an open cut that is bleeding get a bandage
+- In case of injury, judge the severity and receive first aid as necessary
 
 - Keep the robot away from glass and walls
-  - Over the decades we have accidentally scuffed and punctured the walls
-  - Please avoid doing so
-
-- Do not implement any infinite loops
-  - This is annoying to debug and will render the robot non-functional
-  - ~~while(true){}~~
-
+  - We have accidentally scuffed and punctured the walls. Please avoid doing so.
+  
 - Do not drive towards people
 
-- If the robot is misbehaving **PRESS ENTER**
+- If the robot is misbehaving **PRESS ENTER**.
 
 - If you are testing code always be ready to hit enter and disable the robot
 
