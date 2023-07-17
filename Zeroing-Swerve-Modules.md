@@ -4,7 +4,7 @@
 
 # Steps
 1. **FACTORY RESET ALL MOTOR CONTROLLERS** (also make sure your drive and steer motors are set correctly) and make sure that all of the encoders are set correctly. 
- - if the anything is incorrect, **do not** change it in code. Rather, change the id numbers of the equipment using [Get Or Flash CAN ID] and [Using Phoenix Tuner].
+ - if the anything is incorrect, **do not** change it in code. Rather, change the id numbers of the equipment using [[Get Or Flash CAN ID]] and [[Using Phoenix Tuner]].
 
 2. Set all of the *_ANGLE_OFFSET constants to -Math.toRadians(0.0)
 
