@@ -20,5 +20,5 @@ Its intriguing:
 [Link text](https://www.youtube.com/watch?v=IHZwWFHWa-w)
 
 ### Photo
-- Here is a outdated, super generic photo of me in front of the Cupertino Library that I took for cases when I need a photo to slap on something.
+Here is a outdated, super generic photo of me in front of the Cupertino Library that I took for cases when I need a photo to slap on something.
 ![Generic Armaan Photo](./../images/introduction_images/Hwang_Justin.png)
