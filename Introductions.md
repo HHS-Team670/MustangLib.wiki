@@ -1,6 +1,6 @@
 ### Instructions
 1. Create a new branch, named `introduction-lastname-firstname`
-2. Copy the [Introduction Template](/introductions/IntroductionTemplate.md) for specific requirements.
+2. Copy the [[Introduction Template]] for specific requirements.
 3. Add your name below under the appropriate class
 4. Submit a commit and notify your lead
 
@@ -13,4 +13,4 @@
 ## 2024
 
 ## 2023
-- [Hwang, Justin](/introductions/JustinHwang.md)
+- [Hwang, Justin](/HHS-Team670/MustangLib/wiki/introductions/JustinHwang.md)
