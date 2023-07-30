@@ -29,4 +29,4 @@ You must include an embedded link! Use the following syntax:
 
 - Insert the photo with the following syntax:
 
-`![Default photo text](/images/introduction_images/FileName.jpg)`
+`![Default photo text](./../images/introduction_images/FileName.jpg)`
