@@ -13,4 +13,4 @@
 ## 2024
 
 ## 2023
-- [Hwang, Justin](/HHS-Team670/MustangLib/wiki/introductions/JustinHwang.md)
+- [Hwang, Justin](/HHS-Team670/MustangLib/wiki/introductions/Justin-Hwang)
