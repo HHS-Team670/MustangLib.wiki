@@ -26,3 +26,4 @@ The following is a list of robot parts with identifiers and helpful links to mak
 - Chain
 - Vector Wheel
 - Spacer
+- Module
