@@ -17,7 +17,7 @@ I've seen how abruptly life can end, so why should I waste time?
 
 ### Favorite Youtube video
 Its intriguing:
-[Link text](https://www.youtube.com/watch?v=IHZwWFHWa-w)
+[Gradient Descent](https://www.youtube.com/watch?v=IHZwWFHWa-w)
 
 ### Photo
 - Here is a outdated, super generic photo of me in front of the Cupertino Library that I took for cases when I need a photo to slap on something.
