@@ -23,4 +23,4 @@ I really love anything from [3Blue1Brown](https://youtu.be/HEfHFsfGXjs). I don't
 ### Photo
 Here's a photo of me at Gyeongbokgung Palace in Seoul, South Korea!
 
-![Justin Hwang photo](./introduction_images/Hwang_Justin.png)
+![Justin Hwang photo](/HHS-Team670/MustangLib/wiki/introductions/introduction_images/Hwang_Justin.png)
