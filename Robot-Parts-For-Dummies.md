@@ -1,4 +1,4 @@
-#### Authors: Armaan
+#### Authors: Armaan, Aditi
 
 
 # Robot Parts for Dummies
@@ -17,9 +17,13 @@ The following is a list of robot parts with identifiers and helpful links to mak
 - Battery
 - Neo
 - Neo550
+- SparkMax
+- Encoder
+- RSL
 
 ### Mechanical
 - Gearbox
 - Chain
 - Vector Wheel
 - Spacer
+- Module
