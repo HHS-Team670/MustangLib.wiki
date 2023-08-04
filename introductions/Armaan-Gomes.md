@@ -6,7 +6,7 @@ Hi, my name is Armaan Gomes. At robotics, I currently run the tech team with Adi
 
 ### Non-robotics interests
 - **Research**: Its just like diving down a wikipedia rabbit hole or taking a lookat the entire iceberg of something or whatever its called nowadays but the key differenc is you get paid and have bragging rights.
-- **Taekwondo**: I've been doing taekwondo for nearly a decade, currently hold a third degree black belt. [Here](https://drive.google.com/file/d/1Rmeqtc-MUEkVfIAden3BSu9ppCNgo2TF/view?usp=sharing) is a video where I nearly take out two intructors with debris.
+- **Taekwondo**: I've been doing taekwondo for nearly a decade, currently hold a third degree black belt. [Here](https://drive.google.com/file/d/1Rmeqtc-MUEkVfIAden3BSu9ppCNgo2TF/view?usp=sharing) is a video where I nearly take out two instructors with debris.
 - **Cybersecurity**: I enjoy running Windows inside Windows and am the president of the Cybersecurity Club (which you should totally go to). We do well at picoCTF, the world's largest cybersecurity competition every year
 
 ### Favorite Quote
