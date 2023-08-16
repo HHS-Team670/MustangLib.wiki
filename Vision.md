@@ -1,23 +1,23 @@
-#Vision
-##What vision is:
+# Vision
+## What vision is:
 Using what the robot sees to let it understand the environment around it. (apriltags)
 
-##Why:
+## Why:
 let robot accurately determine its location --> more automation (accurate auton, even on the fly auto paths during teleop)
 
-##How:
-###Hardware:
+## How:
+### Hardware:
 - Raspberry pi
 	a mini computer
 - global shutter camera(s)
 	unlike rolling shutter, global shutter cameras take a picture at once. This means no distortion when moving
 
-###Software:
+### Software:
 - Photonvision
 	vision software for frc. Does most of the complicated vision math for us (like solvepnp which maps 2d -> 3d)
 - odometry + vision pose estimator
 
-##Setup
+## Setup
 1. set up hardware
 	a. flash photonvision software onto pi (the micro sd card)
 		- balena etcher or raspberry pi imager + sd card reader
