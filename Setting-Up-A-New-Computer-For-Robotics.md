@@ -21,7 +21,7 @@ Feel free to contact us if you have questions: [dev@homesteadrobotics.com](mailt
 ---
 
 - Recently the school installed securly, a firewall on the school wifi that prevents us from downloading dependencies and libraries from the internet.
-- To fix this you will need to install 1.1.1.1 from  (https://1.1.1.1/) 
+- To fix this you will need to install 1.1.1.1 from  [1.1.1.1](https://1.1.1.1/) 
 - After installing 1.1.1.1 click on the settings icon in the tooltip and switch to 1.1.1.1 (instead of 1.1.1.1 with WARP) as the school has broken WARP.
 - You should not need to log in with your email to browse the web anymore.  
 
