@@ -39,3 +39,63 @@ let robot accurately determine its location --> more automation (accurate auton,
 		iii. possible apriltag combos
 	(figure these out with logic)
 	e. vision trust values based on number of apriltags seen
+
+## Pose estimator
+- combination of vision and odometry (physical encoder values) to estimate the robot's pose (coordinate and angle)
+- how vision odometry pose combination works (SwerveDrivePoseEsimator::addVisionMeasurement):
+	Step 0: If the vision measurement is old enough to be outside the pose buffer's timespan, skip.
+
+	Step 1: Get the pose odometry measured at the moment the vision measurement was made.
+
+	Step 2: Measure the twist (the difference between 2 poses) between the odometry pose and the vision pose.
+
+	Step 3: We should not trust the twist entirely, so instead we scale this twist by a Kalman
+	gain matrix representing how much we trust vision measurements compared to our current pose.
+		Kalman filter (sensor fusion algorithm) - optimal estimation algorithm
+
+		How Kalman Filter works (Good video to watch: https://www.youtube.com/watch?v=ul3u2yLPwU0)
+			- Noisy measurements have a probability distribution in which the true state lies in
+			- to get an optimal estimate, multiply each probability distribution, which will result in a distribution with less variance
+				- optimal state is the average of the multiplied probabiliy distributions
+			- note: kalman filter math is calculated in addVisionMeasurement, if you want to see how it works, watch part 4 of the linked video
+
+	Step 4: Convert back to Twist2d.
+
+	Step 5: Reset Odometry to state at sample with vision adjustment.
+
+	Step 6: Record the current pose to allow multiple measurements from the same timestamp
+
+	Step 7: Replay odometry inputs between sample time and latest recorded sample to update the
+	pose buffer and correct odometry.
+
+	Computer vision pose estimation error (apriltags)
+		- pose estimation solely through vision will have error
+			- if we plot a large sample of estimated poses at fixed distances to apriltags, we get gaussian probability distributions
+			- the standard deviation of these probability distributions scales exponentially with respect to distance from apriltags
+				(we can graph with exponential function!)
+		- with multiple apriltags, the standard deviation exponential functions vary
+			- more apriltags, less error, so you can expect the function to be less steep as there are more apriltags in view
+
+
+What we still need to work on (read the pose estimator section first):
+	- figuring out the vision probability distribution standard deviation exponential functions for each number of possible apriltags in view
+		for n apriltag(s): stddev = Ae^(Bx)
+			let x be the average distance from the n apriltag(s)
+		
+		in MustangLib, this is quantified in VisionSubsystemBase as UnitDeviationParameters(distanceMultiplier, eulerMultiplier, minimum)
+			A - eulerMultiplier
+			B - distanceMultiplier
+
+			minimum - deviation cutoff (if it's too small, default to min)
+	
+	to figure out each of the deviation functions:
+		1. plot multiple points with n seen apriltag(s) at the same average distance to the tag, and try to include mutiple angles
+			- plot separate graphs for x, y, and theta
+		2. use a graphing calculator to find the standard deviation of these points for x, y, and theta (probability curve stdev)
+		3. repeat steps 1 and 2 at multiple average distances to the n seen apriltag(s)
+		4. estimate the stdev functions (x, y, and theta) through exponential regression
+		5. record the functions and the respective number of apriltags it corresponds with
+		6. repeat this process n times (with 1 apriltag, 2 apriltags, 3 apriltags, ... n apriltags seen)
+
+	in VisionSubsystemBase, these deviation functions are stored as a Map, with the key being the number of tags seen, and the value being TagCountDeviation
+		TagCountDeviation is an object that contains the three UnitDeviationParams: x, y, and theta
