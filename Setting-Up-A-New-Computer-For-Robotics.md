@@ -52,7 +52,7 @@ Next, for an easy-to-use GUI, install GitHub Desktop here: [https://desktop.gith
     2. For Mac:  
         1. Install [VS Code](https://code.visualstudio.com/download)
         2. Install the WPiLib extension
-4. Direct link to the official WPILib and tools release, for reference: [https://github.com/wpilibsuite/allwpilib/releases/](https://github.com/wpilibsuite/allwpilib/releases/tag/v2020.1.1). Check for updates if necessary, in the case of changes we'll let you know.
+4. Direct link to the official WPILib and tools release, for reference: [https://github.com/wpilibsuite/allwpilib/releases/](https://github.com/wpilibsuite/allwpilib/releases). Check for updates if necessary, in the case of changes we'll let you know.
 
 ## Additional VSCode Plugins
 
