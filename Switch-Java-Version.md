@@ -1,6 +1,6 @@
 # How to switch java version
 #### Authors: Armaan, Aditi
-#### Date: 7/7/23
+#### Date: 8/15/23
 
 # Steps
 ## For Java 17
@@ -16,13 +16,12 @@
 3. *sudo mv downloads/jdk-<version>.jdk /Library/Java/JavaVirtualMachines/jdk-<version>.jdk* to move the java into the correct path
 4. https://medium.com/@devkosal/switching-java-jdk-versions-on-macos-80bc868e686a 
     - use /usr/libexec/java_home -V to make sure that your java is in the correct place
-    - switch to open ~/.zshrc if it doesn't permanently set using open ~/.bash_profile
 5. touch .zshrc
 6. nano .zshrc
 7. add source ~/.bash_profile
 8. save, quit, check with java -version
 - if you get a malware popup go to privacy and settings in your settings and approve the jdk
-
+- switch to open ~/.zshrc if it doesn't permanently set using open ~/.bash_profile
 
 ## Windows: 
 2. https://www.happycoders.eu/java/how-to-switch-multiple-java-versions-windows/
