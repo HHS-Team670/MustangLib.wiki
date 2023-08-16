@@ -16,6 +16,16 @@ Feel free to contact us if you have questions: [dev@homesteadrobotics.com](mailt
 - Have an up-to-date version of the Java Development Kit (JDK) installed
     - You will need Java 17
     - See [[Switch-Java-Version]] for how to install java 17
+## Internet Tools
+
+---
+
+- Recently the school installed securly, a firewall on the school wifi that prevents us from downloading dependencies and libraries from the internet.
+- To fix this you will need to install 1.1.1.1 from  [https://1.1.1.1/] 
+- After installing 1.1.1.1 click on the settings icon in the tooltip and switch to 1.1.1.1 (instead of 1.1.1.1 with WARP) as the school has broken WARP.
+- You should not need to log in with your email to browse the web anymore.  
+
+
 
 ## GitHub Setup
 
