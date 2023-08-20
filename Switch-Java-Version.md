@@ -3,13 +3,12 @@
 #### Date: 8/15/23
 
 # Steps
-## For Java 17
-1. Install Java 17 using this link: https://www.oracle.com/java/technologies/downloads/#java17
+## Install Java
+1. Install java from here https://jdk.java.net/archive/
     - For Mac: download Arm 64 if you are using a M-series chip, otherwise download x64
 2. If your computer is currently on a version of java other than 17 follow the below steps 
     - This step does not apply if this is the first time downloading java
-## For Java 11
-1. Install java from here https://jdk.java.net/archive/
+
 
 ## Mac:
 2. open terminal
