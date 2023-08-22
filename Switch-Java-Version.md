@@ -12,13 +12,13 @@
 
 ## Mac:
 2. open terminal
-3. *sudo mv downloads/jdk-<version>.jdk /Library/Java/JavaVirtualMachines/jdk-<version>.jdk* to move the java into the correct path
+3. `sudo mv downloads/jdk-<version>.jdk /Library/Java/JavaVirtualMachines/jdk-<version>.jdk` to move the java into the correct path
 4. https://medium.com/@devkosal/switching-java-jdk-versions-on-macos-80bc868e686a 
-    - use /usr/libexec/java_home -V to make sure that your java is in the correct place
-5. touch .zshrc
-6. nano .zshrc
-7. add source ~/.bash_profile
-8. save, quit, check with java -version
+    - use `/usr/libexec/java_home -V` to make sure that your java is in the correct place
+5. `touch .zshrc`
+6. `nano .zshrc`
+7. `add source ~/.bash_profile`
+8. Save, quit, check with `java -version`
 - if you get a malware popup go to privacy and settings in your settings and approve the jdk
 - switch to open ~/.zshrc if it doesn't permanently set using open ~/.bash_profile
 
