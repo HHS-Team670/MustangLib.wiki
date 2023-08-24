@@ -30,7 +30,7 @@ I used to care too much about what other people thought of me, to the point wher
 Anything from this [dude](https://www.youtube.com/@CasuallyExplained). CasuallyExplained is funny afff
 
 ### Photo
-Silly pre senior prom photo with me and 2023 mech co-lead Ansel !
+Silly pre senior prom photo with me (right) and 2023 mech co-lead Ansel (left) !
 
 ![me](/HHS-Team670/MustangLib/wiki/images/introduction_images/Chang_Ethan.jpg)
 
