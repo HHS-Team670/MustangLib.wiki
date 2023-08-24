@@ -12,7 +12,7 @@ Howdy y'all, I'm Ethan! I've been in Homestead Robotics for 2 years, and during 
     - I love cats but I'm allergic to them :(
     - here's a pic of my friend's cats bein goofy
 
-![ferb](../images/introduction_images/Chang_Ethan_Ferb.jpg)
+![ferb](/HHS-Team670/MustangLib/wiki/images/introduction_images/Chang_Ethan_Ferb.jpg)
 
 ### Favorite Quote
 > Your time is limited.
@@ -32,5 +32,5 @@ Anything from this [dude](https://www.youtube.com/@CasuallyExplained). CasuallyE
 ### Photo
 Silly pre senior prom photo with me and 2023 mech co-lead Ansel !
 
-![me](../images/introduction_images/Chang_Ethan.jpg)
+![me](/HHS-Team670/MustangLib/wiki/images/introduction_images/Chang_Ethan.jpg)
 

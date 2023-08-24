@@ -14,3 +14,4 @@
 
 ## 2023
 - [Hwang, Justin](/HHS-Team670/MustangLib/wiki/Justin-Hwang)
+- [Chang, Ethan](/HHS-Team670/MustangLib/wiki/Ethan-Chang)
