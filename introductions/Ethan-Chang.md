@@ -8,7 +8,7 @@ Howdy y'all, I'm Ethan! I've been in Homestead Robotics for 2 years, and during 
 - **Piano**: Like every asian kid, I was ~~forced~~volunteered myself to play piano since I was 6. But I started to enjoy it, and I play songs for fun.
     - my favorite songs to play are Liebestraum No. 3 and Merry-Go-Round of Life
 - **Lion Dance**: I love playing percussion and occasionally do the actual dancing, but the most fun thing about it is the whole team having fun
-- **Interest 3**: cats
+- **Cats**: they're better than dogs
     - I love cats but I'm allergic to them :(
     - here's a pic of my friend's cats bein goofy
 
