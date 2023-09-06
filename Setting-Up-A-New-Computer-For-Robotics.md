@@ -85,6 +85,6 @@ These help with reading and making sense of data files:
 
 We will be using the platforms Discord and Trello for communication and planning. If you haven't already, make a Discord account at [https://discord.com](https://discord.com).
 
-To join the Team 670 discord server, please email a lead with your school email account.
+Join the tech workshop server here: https://discord.gg/hzRas4PD
 
 Make sure you are receiving emails! If you aren’t receiving (and reading!) emails, contact a lead ASAP. [https://bit.ly/HomesteadRobotics](https://bit.ly/HomesteadRobotics) - Join the email list if you aren’t receiving emails.
