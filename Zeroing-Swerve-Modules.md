@@ -18,5 +18,6 @@
 6. Set the values of the k____ModuleSteerOffsetRadians to -Math.toRadians(<the angle you recorded>) NOTE: All angles must be in degrees.
 
 7. Re-deploy, **Power Cycle**, and try to drive the robot forwards. All the wheels should stay parallel to each other. If not go back to step 3.
+    - If you are confident that you have the right values you could try power cycling again before going back to step 3
 
 8. Make sure all the wheels are spinning in the correct direction. If not add 180 degrees to the offset of each wheel that is spinning in the incorrect direction. i.e:-Math.toRadians(<angle)+180.0)
