@@ -1,6 +1,6 @@
 # Setup and Protocols Guide
 #### Authors: Armaan, Aditi
-#### Last Updated: 7/7/23
+#### Last Updated: 9/12/23
 
 ---
 
@@ -38,6 +38,8 @@ If you haven't already, create a GitHub account at [www.github.com](www.github.c
 Access to repositories on the team page will be provided as needed.
 
 Next, for an easy-to-use GUI, install GitHub Desktop here: [https://desktop.github.com/](https://desktop.github.com/)
+
+If you have a mac, you will also need to get an ssh key for github: [https://docs.github.com/en/authentication/connecting-to-github-with-ssh/generating-a-new-ssh-key-and-adding-it-to-the-ssh-agent]
 
 ## FRC Java Tools Setup
 
