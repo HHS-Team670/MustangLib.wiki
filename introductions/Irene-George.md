@@ -15,7 +15,7 @@ Greetings mortals. Tis I, Irene. I hope to do cool stuff in software n stuff.
 > `>"What's behind you doesn't matter" 
 > \- Enzo Ferrari
 
-*Ferrari's a cool guy*
+*Ferrari's a cool guy. Also, I tend to dwell in the past a lil too much.*
 
 ### Favorite Youtube video
 You must include an embedded link! Use the following syntax:
@@ -23,10 +23,6 @@ You must include an embedded link! Use the following syntax:
 [really scary video](https://https://www.youtube.com/watch?v=PpiNSEyRQrU)
 
 ### Photo
-- Include a short description of your photo.
+- Das me looking cool as always
 
-- Name your photo `LastName_FirstName.jpg` and move it to `/images/introduction_images`
-
-- Insert the photo with the following syntax:
-
-`![Default photo text](./../images/introduction_images/FileName.jpg)`
+`![Default photo text](./../images/introduction_images/George_Irene.jpg)`

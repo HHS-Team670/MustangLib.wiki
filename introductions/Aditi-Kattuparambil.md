@@ -5,7 +5,7 @@
 Hi, my name is Aditi Kattuparambil. I am a tech lead and have worked on the 2023 robot arm and auton. 
 
 ### Non-robotics interests
-- **Genshin Impact**: A cringy AR 59 Genshin Impact adict who mains yanfei and collects short people.
+- **Genshin Impact**: A cringy AR 59 Genshin Impact addict who mains yanfei and collects short people.
 - **Cooking**: I enjoy cooking and baking things. Especially potatoes. Any kind of potato is wonderful. I also bake cookies, cupcakes and lava cakes. imho lava cakes >.
 - **Interest 3**:
     - If you have sub-points, you can indent the dashes!
