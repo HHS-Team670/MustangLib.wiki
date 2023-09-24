@@ -80,7 +80,7 @@ To **ensure** that our pose estimation values are accurate, we use a Kalman filt
 - Noisy measurements have a probability distribution in which the true state lies in
 - to get an optimal estimate, multiply each probability distribution, which will result in a distribution with less variance
 - optimal state is the average of the multiplied probabiliy distributions
-- [Here's]((https://www.youtube.com/watch?v=ul3u2yLPwU0) a good video to watch
+- [Here's](https://www.youtube.com/watch?v=ul3u2yLPwU0) a good video to watch
   - note: kalman filter math is calculated in [`SwerveDrivePoseEsimator::addVisionMeasurement`](https://github.com/wpilibsuite/allwpilib/blob/d0305951ad0e711c693f7294bfbaff95f1073eb3/wpimath/src/main/java/edu/wpi/first/math/estimator/PoseEstimator.java#L146C3-L192), if you want to see how it works, watch part 4 of the linked video
 
 ### Determining Vision Probability for the Kalman Filter
