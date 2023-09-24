@@ -41,6 +41,7 @@ Software setup is made easy with [`VisionSubsystemBase.Config`](https://github.c
     2. `int kMaxFrameFIDs` - max number of apriltags in a frame to filter 
     3. `List<Set<Integer>> kPossibleFIDCombinations` - possible apriltag combos (figure these out with your brain)
 5. `Map<Integer, TagCountDeviation> kVisionStdFromTagsSeen` - vision "trust values" ([probability curve std devs](https://github.com/HHS-Team670/MustangLib/wiki/Vision/#kalman-filter-and-vision)) [based on number of apriltags seen](https://github.com/HHS-Team670/MustangLib/wiki/Vision/computer-vision-pose-estimation-error-apriltags)
+    `TagCountDeviation` is an object that contains the three `UnitDeviationParams`: `x`, `y`, and `theta`
 
 # Computer vision pose estimation error with AprilTags
 - pose estimation solely through vision will have error
@@ -101,6 +102,4 @@ In MustangLib, this is quantified in `VisionSubsystemBase` as [`UnitDeviationPar
 4. estimate the stdev functions (x, y, and theta) through exponential regression
 5. record the functions and the respective number of apriltags it corresponds with
 6. repeat this process n times (with 1 apriltag, 2 apriltags, 3 apriltags, ... n apriltags seen)
-
-	in VisionSubsystemBase, these deviation functions are stored as a Map, with the key being the number of tags seen, and the value being TagCountDeviation
-		TagCountDeviation is an object that contains the three UnitDeviationParams: x, y, and theta
+    In `VisionSubsystemBase`, these deviation functions are stored as a Map, with the key being the number of tags seen, and the value being TagCountDeviation
