@@ -13,7 +13,9 @@ Testing autonomous routines can be incredibly [tedious, time consuming, and frus
 
 - **Designate a video-taker.** It's super helpful to observe what went wrong. Was the trajectory wrong? Did it overshoot in the middle or just at the end? Was the intake spinning? etc. Also, when you review the videos, you'll feel like [Tadashi from Big Hero Six](https://youtu.be/xAWesAmOjrw?t=77) :)
 
-- **Don't make the robot turn too quickly.** The slow turn on the left is preferred over the fast turn on the right. When the robot turns too quickly, it varies more from one trial to the next.
+- **Use pass-through when possible.** Turning often introduces skew with a Swerve drive, and is very inconsistent with a Tank drive. Utilize pass-through or pass-over when possible. See [Our 2022 Auto](https://youtu.be/tAk0Vtfeh-c) for an example of pass-through, and [971's 2023 Auto](https://youtu.be/9yi3DPg4Ki0) for an example of pass-over. [254's 2018 Auto](https://youtu.be/pfhBCb6bXpE) utilized pass-through to place 4 cubes on the Switch and was a major contributor to their undefeated season.
+
+- **When turning IS necessary, turn fast** The slow turn on the left is worse than the fast turn on the right. When the robot turns too slowly, it varies more from one trial to the next.
 
 ![Slow turn](images/auton/slow180.gif) ![Fast turn](images/auton/fast180.gif)
 
@@ -32,8 +34,6 @@ Testing autonomous routines can be incredibly [tedious, time consuming, and frus
 
 
 - **Tape down carpet seams.** See [2023 Auton Testing (2:28)](https://youtu.be/RTX3hRpmB8g?t=148)
-
-- **Use pass-through when possible.** Turning often introduces skew with a Swerve drive, and is very inconsistent with a Tank drive. Utilize pass-through or pass-over when possible. See [Our 2022 Auto](https://youtu.be/tAk0Vtfeh-c) for an example of pass-through, and [971's 2023 Auto](https://youtu.be/9yi3DPg4Ki0) for an example of pass-over. [254's 2018 Auto](https://youtu.be/pfhBCb6bXpE) utilized pass-through to place 4 cubes on the Switch and was a major contributor to their undefeated season.
 
 ## Resources
 Here are some other autonomous routines to be inspired by!
