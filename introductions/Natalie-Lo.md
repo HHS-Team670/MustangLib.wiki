@@ -17,5 +17,4 @@ You must include an embedded link! Use the following syntax:
 
 ### Photo
 - Here's a photo of me at my second tech meeting for robotics.
-
-`![Natalie Lo](./../images/introduction_images/Lo_Natalie.jpg)`
+![Natalie Lo](/HHS-Team670/MustangLib/wiki/images/introduction_images/Lo_Natalie.jpg)
