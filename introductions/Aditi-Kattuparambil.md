@@ -22,6 +22,4 @@ honestly anything from [Real Life Lore](https://www.youtube.com/@RealLifeLore). 
 ### Photo
 - Me in the hall of mirrors in the Palace of Versailes (it was pretty)
 
-- Name your photo `LastName_FirstName.jpg` and move it to `/images/introduction_images`
-
-`![Aditi](./../images/introduction_images/Aditi_Kattuparambil.jpg)`
+![Random Aditi Image](/HHS-Team670/MustangLib/wiki/images/introduction_images/Aditi_Kattuparambil.png)
