@@ -5,9 +5,15 @@
 4. Submit a commit and notify your lead
 
 ## 2027
+- [George, Irene](/HHS-Team670/MustangLib/wiki/Irene-George)
+- [So, Matthew](/HHS-Team670/MustangLib/wiki/Matthew-So)
+
 
 ## 2026
-
+- [Kattuparambil, Aditi](/HHS-Team670/MustangLib/wiki/Aditi-Kattuparambil)
+- [Lo, Natelie](/HHS-Team670/MustangLib/wiki/Natelie-Lo)
+- [Sadeh, Ofek](/HHS-Team670/MustangLib/wiki/Ofek-Sadeh)
+- [Wescott, Evan](/HHS-Team670/MustangLib/wiki/Evan-Wescott)
 ## 2025
 - [Gomes, Armaan](/HHS-Team670/MustangLib/wiki/Armaan-Gomes)
 ## 2024

@@ -28,4 +28,4 @@ You must include an embedded link! Use the following syntax:
 
 `![#RandomPhoto](/HHS-Team670/MustangLib/wiki/images/introduction_images/Evan_Wescott.jpg)`
 
-`![Default photo text](./../images/introduction_images/FileName.jpg)`
+`![Default photo text](./../images/introduction_images/Evan_Wescott).jpg)`
