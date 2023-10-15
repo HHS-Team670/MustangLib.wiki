@@ -11,7 +11,7 @@
 
 ## 2026
 - [Kattuparambil, Aditi](/HHS-Team670/MustangLib/wiki/Aditi-Kattuparambil)
-- [Lo, Natelie](/HHS-Team670/MustangLib/wiki/Natelie-Lo)
+- [Lo, Natalie](/HHS-Team670/MustangLib/wiki/Natalie-Lo)
 - [Sadeh, Ofek](/HHS-Team670/MustangLib/wiki/Ofek-Sadeh)
 - [Wescott, Evan](/HHS-Team670/MustangLib/wiki/Evan-Wescott)
 ## 2025
