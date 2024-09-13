@@ -51,9 +51,10 @@ If you have a mac, you will also need to get an ssh key for github: https://docs
 2. The IDE we will be using is Visual Studio Code, which allows us to easily deploy robot code with GradleRIO and also supports a ton of languages. We'll be downloading VSCode along with the WPILib library and special FRC plugins as well as other utilities.
 
 3. Follow the instructions to download and install all these tools:
-        i. [https://docs.wpilib.org/en/latest/docs/getting-started/getting-started-frc-control-system/wpilib-setup.html](https://docs.wpilib.org/en/latest/docs/getting-started/getting-started-frc-control-system/wpilib-setup.html)
 
-        ii. Choose the instructions for your OS, and follow the prompts exactly as on that webpage.
+i. [https://docs.wpilib.org/en/latest/docs/getting-started/getting-started-frc-control-system/wpilib-setup.html](https://docs.wpilib.org/en/latest/docs/getting-started/getting-started-frc-control-system/wpilib-setup.html)
+
+ii. Choose the instructions for your OS, and follow the prompts exactly as on that webpage.
 
 4. Direct link to the official WPILib and tools release, for reference: [https://github.com/wpilibsuite/allwpilib/releases/](https://github.com/wpilibsuite/allwpilib/releases). Check for updates if necessary, in the case of changes we'll let you know.
 
