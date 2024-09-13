@@ -1,5 +1,5 @@
 # Setup and Protocols Guide
-#### Authors: Armaan, Aditi
+#### Authors: Armaan, Aditi, Ofek
 #### Last Updated: 9/12/24
 
 ---
@@ -12,10 +12,11 @@ Feel free to contact us if you have questions: [dev@homesteadrobotics.com](mailt
 
 - Access to a computer running Windows, MacOS, or Linux
     - We **strongly discourage** trying to use a Chromebook; you'd have to boot Linux on it or find other ways as the tools we'll be using aren't supported on it.
-    - If you don't have your own computer to work on, you will have to find someone to work with. Please try to get a laptop– You can’t learn how to code without practicing your skills!
+    - If you don't have your own computer to work on, you will have to find someone to work with. Please try to get a laptop – You can’t learn how to code without practicing your skills!
 - Have an up-to-date version of the Java Development Kit (JDK) installed
     - You will need Java 17
     - See [[Switch-Java-Version]] for how to install java 17
+
 ## Internet Tools
 
 ---
@@ -37,7 +38,7 @@ If you haven't already, create a GitHub account at [www.github.com](www.github.c
 
 Access to repositories on the team page will be provided as needed.
 
-Next, for an easy-to-use GUI, install GitHub Desktop here: [https://desktop.github.com/](https://desktop.github.com/)
+Next, for an easy-to-use GUI (Graphical User Interface), install GitHub Desktop here: [https://desktop.github.com/](https://desktop.github.com/)
 
 If you have a mac, you will also need to get an ssh key for github: https://docs.github.com/en/authentication/connecting-to-github-with-ssh/generating-a-new-ssh-key-and-adding-it-to-the-ssh-agent
 
@@ -54,6 +55,7 @@ If you have a mac, you will also need to get an ssh key for github: https://docs
     2. For Mac:  
         1. Install [VS Code](https://code.visualstudio.com/download)
         2. Install the WPiLib extension
+Alternetivly if there are problems with WPILib's VSCode it is possible to download VSCode and add WPILib as an extention.
 4. Direct link to the official WPILib and tools release, for reference: [https://github.com/wpilibsuite/allwpilib/releases/](https://github.com/wpilibsuite/allwpilib/releases). Check for updates if necessary, in the case of changes we'll let you know.
 
 ## Additional VSCode Plugins
@@ -74,12 +76,19 @@ General:
 - Git History
 - Git Project Manager
 - GitLens
+- LiveShare
 
+Nice to have:
+
+- Intllicode
+- Power Mode
 
 These help with reading and making sense of data files:
 
 - Rainbow CSV
 - PrettifyJSON
+- Prettier
+- vscode-icons
 
 ## Communication 
 
