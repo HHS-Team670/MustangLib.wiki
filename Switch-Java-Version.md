@@ -1,6 +1,6 @@
 # How to switch java version
 #### Authors: Armaan, Aditi
-#### Date: 8/15/23
+#### Date: 9/12/24
 
 # Steps
 ## Install Java
