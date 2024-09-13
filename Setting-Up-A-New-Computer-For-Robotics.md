@@ -52,8 +52,9 @@ If you have a mac, you will also need to get an ssh key for github: https://docs
 
 3. Follow the instructions to download and install all these tools:
 
-        a. [https://docs.wpilib.org/en/latest/docs/getting-started/getting-started-frc-control-system/wpilib-setup.html](https://docs.wpilib.org/en/latest/docs/getting-started/getting-started-frc-control-system/wpilib-setup.html)
-        b. Choose the instructions for your OS, and follow the prompts exactly as on that webpage.
+        i. [https://docs.wpilib.org/en/latest/docs/getting-started/getting-started-frc-control-system/wpilib-setup.html](https://docs.wpilib.org/en/latest/docs/getting-started/getting-started-frc-control-system/wpilib-setup.html)
+
+        ii. Choose the instructions for your OS, and follow the prompts exactly as on that webpage.
 
 4. Direct link to the official WPILib and tools release, for reference: [https://github.com/wpilibsuite/allwpilib/releases/](https://github.com/wpilibsuite/allwpilib/releases). Check for updates if necessary, in the case of changes we'll let you know.
 
