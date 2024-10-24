@@ -17,7 +17,7 @@
     - use `/usr/libexec/java_home -V` to make sure that your java is in the correct place
 5. `touch .zshrc`
 6. `nano .zshrc`
-7. add `export JAVA_HOME=`/usr/libexec/java_home -v 17.0.x` `
+7. add: export JAVA_HOME=`/usr/libexec/java_home -v 1.8`
 8. Save, quit, check with `java -version`
 - if you get a malware popup go to privacy and settings in your settings and approve the jdk
 - switch to open ~/.zshrc if it doesn't permanently set using open ~/.bash_profile
